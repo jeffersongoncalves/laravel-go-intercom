@@ -2,6 +2,10 @@
 
 # Laravel Go Intercom
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-intercom?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-intercom/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-intercom/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-intercom/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-intercom?style=flat-square)](LICENSE.md)
+
 [Intercom](https://developers.intercom.com/docs/references/rest-api/api.intercom.io) REST API client for [Laravel for Go](https://go.laravel.com): contacts, conversations, messages, companies, tags, articles, admins and events.
 
 Go port of [jeffersongoncalves/laravel-intercom](https://github.com/jeffersongoncalves/laravel-intercom).
